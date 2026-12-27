@@ -128,11 +128,13 @@ I troubleshoot issues with enterprise users over chat, explain likely causes and
 
 <img src="assets/terminal.svg" width="35%" align="right" alt="Illustration of a document retrieval query">
 
-**Currently building**
+**Engineering interests**
 
-- AetherSpace email digests for grouped mentions
-- Flora AI’s disease detection results page
-- Document search with MiniLM embeddings and FAISS
+- Generative AI and AI agents
+- Retrieval-augmented generation (RAG)
+- Full-stack application development
+- Cloud architecture and deployment
+- AI-assisted software engineering
 
 <br clear="right">
 
