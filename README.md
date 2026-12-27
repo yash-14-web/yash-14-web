@@ -115,10 +115,10 @@ The ARIMA model uses past prices to estimate the next value. The dashboard lets 
 
 ## Experience
 
-**2026 – Present · Tata Consultancy Services · Chennai**
+![Tata Consultancy Services, Chennai. Current role — AI Engineer, enterprise GenAI support. Joined as an Ignite graduate trainee in September 2026.](assets/experience.svg)
 
-- **September 2026** — Joined TCS through the Ignite graduate training programme.
-- **Current role** — AI Engineer supporting enterprise users of generative AI applications.
+**What I do at TCS**  
+I troubleshoot issues with enterprise users over chat, explain likely causes and guide them through fixes.
 
 [![Google Cloud Associate Cloud Engineer](assets/ace.svg)](https://www.credly.com/users/yaswanth-munagoti)　[Google Skills profile](https://www.skills.google/public_profiles/11724229-11de-4421-8eba-54d390cd14a1)
 
@@ -145,8 +145,23 @@ I use AI to prototype features, then review the code and test edge cases. For ex
 
 ## Activity
 
-![Weekly AetherSpace commits from October 5 to December 27, 2026](assets/activity.svg)
+![2026 public commits to 27 December — AetherSpace 102, Demo 10, Gold Price 3, profile README 2, Customer Segmentation 1.](assets/activity.svg)
 
-[Full GitHub activity](https://github.com/yash-14-web) · [AetherSpace commits](https://github.com/yash-14-web/AetherSpace/commits/main/) · [All repositories](https://github.com/yash-14-web?tab=repositories)
+<details>
+<summary>Explore all five repositories and see how the counts work</summary>
+
+| Repository | My commits |
+| --- | ---: |
+| [AetherSpace](https://github.com/yash-14-web/AetherSpace) | 102 |
+| [Gold Price Analytics](https://github.com/yash-14-web/Gold-Price-Prediction-using-time-series) | 3 |
+| [Customer Segmentation](https://github.com/yash-14-web/Advanced-Customer-Segmentation-Insight-Engine-using-PCA-and-KMeans) | 1 |
+| [Profile README](https://github.com/yash-14-web/yash-14-web) | 2 |
+| [Demo](https://github.com/yash-14-web/Demo) | 10 |
+
+This snapshot counts commits attributed to my account on the default branches of public repositories I own, including merges. GitHub’s contribution calendar also counts other activity, such as issues and pull requests.
+
+</details>
+
+[Full GitHub activity](https://github.com/yash-14-web) · [All public repositories](https://github.com/yash-14-web?tab=repositories)
 
 **Let’s connect**　[LinkedIn](https://www.linkedin.com/in/yaswanth-munagoti-506450259) · [Email me](mailto:yaswanthm130@gmail.com)
