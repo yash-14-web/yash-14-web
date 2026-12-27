@@ -145,20 +145,23 @@ I use AI to prototype features, then review the code and test edge cases. For ex
 
 ## Activity
 
-![2026 public commits to 27 December — AetherSpace 102, Demo 10, Gold Price 3, profile README 2, Customer Segmentation 1.](assets/activity.svg)
+![146 commits across seven repositories through 27 December 2026. Expand below for totals.](assets/activity.svg)
 
 <details>
-<summary>Explore all five repositories and see how the counts work</summary>
+<summary>Commit breakdown by project</summary>
 
-| Repository | My commits |
+| Project | My commits |
 | --- | ---: |
 | [AetherSpace](https://github.com/yash-14-web/AetherSpace) | 102 |
-| [Gold Price Analytics](https://github.com/yash-14-web/Gold-Price-Prediction-using-time-series) | 3 |
-| [Customer Segmentation](https://github.com/yash-14-web/Advanced-Customer-Segmentation-Insight-Engine-using-PCA-and-KMeans) | 1 |
-| [Profile README](https://github.com/yash-14-web/yash-14-web) | 2 |
+| Flora AI | 18 |
+| Smart Classroom | 10 |
+| [Segmentation](https://github.com/yash-14-web/Advanced-Customer-Segmentation-Insight-Engine-using-PCA-and-KMeans) | 1 |
+| [Gold price](https://github.com/yash-14-web/Gold-Price-Prediction-using-time-series) | 3 |
 | [Demo](https://github.com/yash-14-web/Demo) | 10 |
+| [Profile README](https://github.com/yash-14-web/yash-14-web) | 2 |
+| **Total** | **146** |
 
-This snapshot counts commits attributed to my account on the default branches of public repositories I own, including merges. GitHub’s contribution calendar also counts other activity, such as issues and pull requests.
+This snapshot includes my commits and merges on seven default branches through 27 December 2026. Flora AI and Smart Classroom are private, so only their monthly counts and totals appear here.
 
 </details>
 
