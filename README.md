@@ -1,15 +1,9 @@
-![Yaswanth Munagoti • AI Engineer at TCS • Product builder and vibe coder based in Chennai](assets/banner.svg)
+![Yaswanth Munagoti — AI Engineer at TCS, Google Cloud Associate Cloud Engineer. Five projects, technical skills and current work.](assets/profile.svg)
 
-<a href="https://www.linkedin.com/in/yaswanth-munagoti-506450259"><img width="31%" src="assets/linkedin.svg" alt="LinkedIn"></a> <a href="mailto:yaswanthm130@gmail.com"><img width="31%" src="assets/emailme.svg" alt="Email me"></a> <a href="https://www.kaggle.com/munagotiyaswanth"><img width="31%" src="assets/kaggle.svg" alt="Kaggle"></a> 
-
-![01 / SELECTED WORK / 5 PROJECTS / 3 platforms · 2 analytics tools · 02 / EXPERIENCE / AI ENGINEER · TCS / Enterprise generative AI support · 03 / CERTIFICATION / GOOGLE CLOUD / Associate Cloud Engineer](assets/snapshot.svg)
-
-<a href="https://www.skills.google/public_profiles/11724229-11de-4421-8eba-54d390cd14a1"><img width="31%" src="assets/googleskills.svg" alt="Google Skills"></a> <a href="https://www.credly.com/users/yaswanth-munagoti"><img width="31%" src="assets/credly.svg" alt="Credly"></a> 
-
-![04 / PRODUCT PLATFORMS](assets/h4.svg)
+[LinkedIn](https://www.linkedin.com/in/yaswanth-munagoti-506450259) · [Email me](mailto:yaswanthm130@gmail.com) · [Google Skills](https://www.skills.google/public_profiles/11724229-11de-4421-8eba-54d390cd14a1) · [Credly](https://www.credly.com/users/yaswanth-munagoti) · [Kaggle](https://www.kaggle.com/munagotiyaswanth) · [GitHub](https://github.com/yash-14-web)
 
 <details>
-<summary><img width="94%" align="middle" src="assets/row1.svg" alt="AETHERSPACE — Tasks, bugs and code reviews"></summary>
+<summary><b>AetherSpace</b></summary>
 
 **Creator · Django · Channels · PostgreSQL**
 
@@ -22,7 +16,7 @@ I built AetherSpace so teams of 5–15 can plan sprints, assign tasks, discuss b
 </details>
 
 <details>
-<summary><img width="94%" align="middle" src="assets/row2.svg" alt="FLORA AI — Plant health from leaf photos"></summary>
+<summary><b>Flora AI</b></summary>
 
 **Product owner · Django · MobileNetV2**
 
@@ -31,7 +25,7 @@ I coordinate two Django developers working on disease detection and weather feat
 </details>
 
 <details>
-<summary><img width="94%" align="middle" src="assets/row3.svg" alt="SMART CLASSROOM — Teaching and assessment"></summary>
+<summary><b>Smart Classroom</b></summary>
 
 **Application design · Python · Django**
 
@@ -43,10 +37,8 @@ I designed separate workflows for teachers and students. Teachers can post lesso
 
 </details>
 
-![05 / DATA & MACHINE LEARNING](assets/h5.svg)
-
 <details>
-<summary><img width="94%" align="middle" src="assets/row4.svg" alt="CUSTOMER SEGMENTATION — PCA and K-means"></summary>
+<summary><b>Customer segmentation</b></summary>
 
 **[Customer segmentation](https://github.com/yash-14-web/Advanced-Customer-Segmentation-Insight-Engine-using-PCA-and-KMeans)** · PCA / K-means / Streamlit  
 I grouped customers by spending patterns. Two clusters produced the highest silhouette score among the configurations I tested.
@@ -54,29 +46,11 @@ I grouped customers by spending patterns. Two clusters produced the highest silh
 </details>
 
 <details>
-<summary><img width="94%" align="middle" src="assets/row5.svg" alt="GOLD PRICE ANALYTICS — Time-series forecasting"></summary>
+<summary><b>Gold price analytics</b></summary>
 
 **[Gold price analytics](https://github.com/yash-14-web/Gold-Price-Prediction-using-time-series)** · ARIMA / Python / Streamlit  
 I built a dashboard that plots historical gold prices alongside a next-day estimate.
 
 </details>
 
-![06 / TECHNICAL TOOLKIT](assets/h6.svg)
-
-![Web applications / Python, Django, Channels, Tailwind CSS · AI and data / RAG, MiniLM, FAISS, scikit-learn, Streamlit · Cloud and storage / Google Cloud, Render, Supabase, PostgreSQL, SQLite · Development / Git, GitHub, Antigravity, Gemini, ChatGPT](assets/tools.svg)
-
-![07 / GITHUB ACTIVITY](assets/h7.svg)
-
-<a href="https://github.com/yash-14-web"><img width="31%" src="assets/githubactivity.svg" alt="GitHub activity"></a> <a href="https://github.com/yash-14-web/AetherSpace/commits/main/"><img width="31%" src="assets/aetherspacecommits.svg" alt="AetherSpace commits"></a> <a href="https://github.com/yash-14-web?tab=repositories"><img width="31%" src="assets/allrepositories.svg" alt="All repositories"></a> 
-
-![08 / CURRENT FOCUS](assets/h8.svg)
-
-![BUILDING / AETHERSPACE / Email digests for mentions · COORDINATING / FLORA AI / Disease detection workflow · EXPLORING / DOCUMENT Q&A / MiniLM and FAISS retrieval](assets/focus.svg)
-
-![09 / LET’S CONNECT](assets/h9.svg)
-
-<a href="https://www.linkedin.com/in/yaswanth-munagoti-506450259"><img width="31%" src="assets/linkedin.svg" alt="LinkedIn"></a> <a href="mailto:yaswanthm130@gmail.com"><img width="31%" src="assets/emailme.svg" alt="Email me"></a> <a href="https://github.com/yash-14-web"><img width="31%" src="assets/github.svg" alt="GitHub"></a> 
-
-<a href="https://www.skills.google/public_profiles/11724229-11de-4421-8eba-54d390cd14a1"><img width="31%" src="assets/googleskills.svg" alt="Google Skills"></a> <a href="https://www.credly.com/users/yaswanth-munagoti"><img width="31%" src="assets/credly.svg" alt="Credly"></a> <a href="https://www.kaggle.com/munagotiyaswanth"><img width="31%" src="assets/kaggle.svg" alt="Kaggle"></a> 
-
-**Portfolio** · Coming soon
+[GitHub activity](https://github.com/yash-14-web) · [AetherSpace commits](https://github.com/yash-14-web/AetherSpace/commits/main/) · [All repositories](https://github.com/yash-14-web?tab=repositories)
