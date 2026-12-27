@@ -1,28 +1,30 @@
-![Yaswanth Munagoti • AI Engineer at TCS • Product builder and vibe coder based in Chennai](assets/banner.svg)
+# Hi, I’m Yaswanth Munagoti 👋
 
-**[LinkedIn](https://www.linkedin.com/in/yaswanth-munagoti-506450259)　·　[Email me](mailto:yaswanthm130@gmail.com)　·　[Google Skills](https://www.skills.google/public_profiles/11724229-11de-4421-8eba-54d390cd14a1)　·　[Credly](https://www.credly.com/users/yaswanth-munagoti)　·　[Kaggle](https://www.kaggle.com/munagotiyaswanth)**
+**AI Engineer at TCS** · Google Cloud Certified Associate Cloud Engineer · Chennai, India
 
-I support enterprise teams using generative AI at Tata Consultancy Services. Outside work, I build Django applications for team collaboration, plant health and education.
+I help enterprise teams troubleshoot generative AI applications. I also build Django platforms for small teams, growers and classrooms.
 
-**5 featured projects**　 /　 **3 platforms**　 /　 **Google Cloud Certified Associate Cloud Engineer**
+[LinkedIn](https://www.linkedin.com/in/yaswanth-munagoti-506450259)　·　[Email me](mailto:yaswanthm130@gmail.com)　·　[Google Skills](https://www.skills.google/public_profiles/11724229-11de-4421-8eba-54d390cd14a1)　·　[Credly](https://www.credly.com/users/yaswanth-munagoti)　·　[Kaggle](https://www.kaggle.com/munagotiyaswanth)
 
-## 01 / Product platforms
+## Featured platforms
 
 <details open>
-<summary><img src="assets/aether.png" width="78" align="middle" alt=""> <b>AetherSpace</b> — Team collaboration and project management</summary>
+<summary><img src="assets/aether.png" width="58" align="middle" alt=""> <strong>AetherSpace</strong> · Team collaboration and code reviews</summary>
 
 **Creator · Django · Channels · PostgreSQL**
 
 I built AetherSpace so teams of 5–15 can plan sprints, assign tasks, discuss bugs and request code reviews in one workspace.
 
-**Engineering decision** — A comment and its activity entry are saved in one transaction. Email delivery runs separately so a failed notification leaves the discussion intact.
+**How I keep discussions reliable**
+
+I save each comment and its activity entry in one database transaction. Email runs separately, so a notification failure leaves the discussion intact.
 
 [Repository](https://github.com/yash-14-web/AetherSpace) · [System architecture](https://github.com/yash-14-web/AetherSpace/blob/main/docs/02_SYSTEM_ARCHITECTURE.md)
 
 </details>
 
 <details>
-<summary><img src="assets/flora.png" width="78" align="middle" alt=""> <b>Flora AI</b> — Plant disease detection from leaf photos</summary>
+<summary><img src="assets/flora.png" width="58" align="middle" alt=""> <strong>Flora AI</strong> · Plant disease detection from leaf photos</summary>
 
 **Product owner · Django · MobileNetV2**
 
@@ -31,7 +33,7 @@ I coordinate two Django developers working on disease detection and weather feat
 </details>
 
 <details>
-<summary><img src="assets/classroom.png" width="78" align="middle" alt=""> <b>Smart Classroom</b> — Learning tools for teachers and students</summary>
+<summary><img src="assets/classroom.png" width="58" align="middle" alt=""> <strong>Smart Classroom</strong> · Lessons, assignments and assessments</summary>
 
 **Application design · Python · Django**
 
@@ -39,37 +41,56 @@ I designed separate workflows for teachers and students. Teachers can post lesso
 
 **Student dashboard concept · Light and dark themes**
 
-![Smart Classroom interface concept](assets/dashboard.png)
+<img src="assets/dashboard.png" width="480" alt="Smart Classroom student dashboard in light and dark themes">
 
 </details>
 
-## 02 / Data & machine learning
+## Data & machine learning
 
-**[Customer segmentation](https://github.com/yash-14-web/Advanced-Customer-Segmentation-Insight-Engine-using-PCA-and-KMeans)** · PCA / K-means / Streamlit  
+<details>
+<summary>📊 <strong>Customer segmentation</strong> · PCA and K-means</summary>
+
+**PCA / K-means / Streamlit**
+
 I grouped customers by spending patterns. Two clusters produced the highest silhouette score among the configurations I tested.
 
-**[Gold price analytics](https://github.com/yash-14-web/Gold-Price-Prediction-using-time-series)** · ARIMA / Python / Streamlit  
+[View repository ↗](https://github.com/yash-14-web/Advanced-Customer-Segmentation-Insight-Engine-using-PCA-and-KMeans)
+
+</details>
+
+<details>
+<summary>📈 <strong>Gold price analytics</strong> · Time-series forecasting</summary>
+
+**ARIMA / Python / Streamlit**
+
 I built a dashboard that plots historical gold prices alongside a next-day estimate.
 
-## 03 / Technical toolkit
+[View repository ↗](https://github.com/yash-14-web/Gold-Price-Prediction-using-time-series)
+
+</details>
+
+## Technical toolkit
 
 | Area | Tools |
 | --- | --- |
-| Web applications | Python, Django, Channels, Tailwind CSS |
-| AI and data | RAG, MiniLM, FAISS, scikit-learn, Streamlit |
-| Cloud and storage | Google Cloud, Render, Supabase, PostgreSQL, SQLite |
-| Development | Git, GitHub, Antigravity, Gemini, ChatGPT |
+| Web applications | Python · Django · Channels · Tailwind CSS |
+| AI and analytics | RAG · MiniLM · FAISS · scikit-learn · Streamlit |
+| Cloud and data | Google Cloud · Render · Supabase · PostgreSQL · SQLite |
+| Development | Git · GitHub · Antigravity · Gemini · ChatGPT |
 
-## 04 / Current focus
+## What I’m working on
 
-- **AetherSpace** — Combining multiple mentions into one email digest.
-- **Flora AI** — Bringing model predictions into the web application.
-- **Document Q&A** — Retrieving relevant passages using embeddings and FAISS.
+- **AetherSpace** — Grouping multiple mentions into a single email digest.
+- **Flora AI** — Connecting leaf image predictions to the results page.
+- **Document Q&A** — Retrieving relevant passages with MiniLM and FAISS.
 
-[GitHub activity](https://github.com/yash-14-web) · [AetherSpace commits](https://github.com/yash-14-web/AetherSpace/commits/main/) · [All repositories](https://github.com/yash-14-web?tab=repositories)
+<details>
+<summary><strong>How I work as a vibe coder</strong></summary>
 
-## 05 / Let’s connect
+I use AI to prototype features, then review the code and test edge cases. For example, in AetherSpace I check whether a task can be assigned to someone who has left the workspace.
 
-[LinkedIn](https://www.linkedin.com/in/yaswanth-munagoti-506450259) · [yaswanthm130@gmail.com](mailto:yaswanthm130@gmail.com) · [Kaggle](https://www.kaggle.com/munagotiyaswanth) · [Google Skills](https://www.skills.google/public_profiles/11724229-11de-4421-8eba-54d390cd14a1) · [Credly](https://www.credly.com/users/yaswanth-munagoti)
+</details>
 
-**Portfolio** · Coming soon
+---
+
+[Explore my repositories](https://github.com/yash-14-web?tab=repositories) · [AetherSpace commits](https://github.com/yash-14-web/AetherSpace/commits/main/) · [Connect on LinkedIn](https://www.linkedin.com/in/yaswanth-munagoti-506450259)
