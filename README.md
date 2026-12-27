@@ -1,6 +1,4 @@
-<h1 align="center">Yaswanth Munagoti</h1>
-<p align="center"><strong>AI Engineer at TCS　·　Product Builder　·　Vibe Coder</strong><br>
-Google Cloud Certified Associate Cloud Engineer　 ·　 Chennai, India</p>
+![Yaswanth Munagoti • AI Engineer at TCS • Product builder • Vibe coder](assets/banner.svg)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/yaswanth-munagoti-506450259"><img src="assets/linkedin.svg" height="34" alt="LinkedIn"></a>
@@ -12,29 +10,22 @@ Google Cloud Certified Associate Cloud Engineer　 ·　 Chennai, India</p>
 
 I help enterprise teams troubleshoot generative AI applications. My own projects bring Python and machine learning into team collaboration, plant health and education.
 
-## Selected work
+[Featured work](#featured-work)　·　[Experience](#experience)　·　[Toolkit](#toolkit)　·　[Activity](#activity)
 
-<table>
-<tr>
-<th width="33%"><img src="assets/aether.png" height="48" alt=""><br>AetherSpace</th>
-<th width="33%"><img src="assets/flora.png" height="48" alt=""><br>Flora AI</th>
-<th width="33%"><img src="assets/classroom.png" height="48" alt=""><br>Smart Classroom</th>
-</tr>
-<tr>
-<td align="center" valign="top"><a href="assets/aetherspace-preview.png"><img src="assets/aetherspace-preview.png" height="105" alt="AetherSpace design preview"></a><br><sub>Plan sprints and review code</sub></td>
-<td align="center" valign="top"><a href="assets/flora-preview.png"><img src="assets/flora-preview.png" height="105" alt="Flora AI design preview"></a><br><sub>Explore leaf disease detection</sub></td>
-<td align="center" valign="top"><a href="assets/dashboard.png"><img src="assets/dashboard.png" height="105" alt="Smart Classroom design preview"></a><br><sub>Manage lessons and assessments</sub></td>
-</tr>
-</table>
+## Featured work
 
-*Select a design preview to enlarge it, or expand a project below for the engineering details.*
+### <img src="assets/aether.png" width="48" align="middle" alt=""> AetherSpace
 
-<details>
-<summary><strong>AetherSpace</strong>　·　Django and real-time collaboration</summary>
+I built a workspace where small teams can plan sprints, track bugs and review code together.
+
+<details open>
+<summary><strong>Dashboard, demo and architecture</strong></summary>
+
+<p align="center"><a href="assets/aetherspace-preview.png"><img src="assets/aetherspace-preview.png" width="840" alt="AetherSpace — Project dashboard · Design preview"></a><br><sub>Project dashboard · Design preview</sub></p>
 
 **Creator · Django · Channels · PostgreSQL**
 
-I built AetherSpace so teams of 5–15 can plan sprints, assign tasks, discuss bugs and request code reviews in one workspace.
+![Task creation sequence from the launch video](assets/tasks.gif)
 
 **How I keep discussions reliable**
 
@@ -46,66 +37,104 @@ I save each comment and its activity entry in one database transaction. Email ru
 
 </details>
 
-<details>
-<summary><strong>Flora AI</strong>　·　Computer vision and plant health</summary>
+![](assets/divider.svg)
+
+### <img src="assets/flora.png" width="48" align="middle" alt=""> Flora AI
+
+I lead a three-person team building a plant health tool that helps growers interpret leaf photos.
+
+<details open>
+<summary><strong>Explore the detection workflow</strong></summary>
+
+<p align="center"><a href="assets/flora-preview.png"><img src="assets/flora-preview.png" width="840" alt="Flora AI — Disease detection and weather · Landing page concept"></a><br><sub>Disease detection and weather · Landing page concept</sub></p>
 
 **Product owner · Django · MobileNetV2**
 
-I coordinate two Django developers working on disease detection and weather features. Our goal is to help growers understand a predicted disease after uploading a leaf photo.
+The team connects a MobileNetV2 classifier to a Django results page. I coordinate the disease detection and weather features with two developers.
 
 [View Flora AI design](assets/flora-preview.png)
 
 </details>
 
-<details>
-<summary><strong>Smart Classroom</strong>　·　Role-based learning workflows</summary>
+![](assets/divider.svg)
+
+### <img src="assets/classroom.png" width="48" align="middle" alt=""> Smart Classroom
+
+Teachers can publish lessons and assessments. Students can track assignments and review their results.
+
+<details open>
+<summary><strong>Explore the teacher and student views</strong></summary>
+
+<p align="center"><a href="assets/dashboard.png"><img src="assets/dashboard.png" width="500" alt="Smart Classroom — Student dashboard · Light and dark design concepts"></a><br><sub>Student dashboard · Light and dark design concepts</sub></p>
 
 **Application design · Python · Django**
 
-I designed separate workflows for teachers and students. Teachers can post lessons, create quizzes and grade assignments. Students can follow coursework and check report cards.
+I designed separate permissions for publishing coursework, taking quizzes and viewing report cards.
 
 [View Smart Classroom design](assets/dashboard.png)
 
 </details>
 
-## Data & machine learning
+![](assets/divider.svg)
 
-<details>
-<summary>📊 <strong>Customer segmentation</strong> · PCA and K-means</summary>
+### Customer segmentation
+
+I used PCA and K-means to identify groups of customers with similar spending patterns.
+
+<details open>
+<summary><strong>See the result and code</strong></summary>
+
+<p align="center"><a href="assets/pca.svg"><img src="assets/pca.svg" width="840" alt="Customer segmentation — Analysis workflow"></a><br><sub>Analysis workflow</sub></p>
 
 **PCA / K-means / Streamlit**
 
-I grouped customers by spending patterns. Two clusters produced the highest silhouette score among the configurations I tested.
+Two clusters produced the highest silhouette score among the configurations I tested.
 
 [View repository ↗](https://github.com/yash-14-web/Advanced-Customer-Segmentation-Insight-Engine-using-PCA-and-KMeans)
 
 </details>
 
-<details>
-<summary>📈 <strong>Gold price analytics</strong> · Time-series forecasting</summary>
+![](assets/divider.svg)
+
+### Gold price analytics
+
+I built a Streamlit dashboard that pairs historical gold prices with a next-day ARIMA estimate.
+
+<details open>
+<summary><strong>Explore the model and code</strong></summary>
+
+<p align="center"><a href="assets/gold.gif"><img src="assets/gold.gif" width="840" alt="Gold price analytics — Dashboard walkthrough · Price history, technical analysis and forecast"></a><br><sub>Dashboard walkthrough · Price history, technical analysis and forecast</sub></p>
 
 **ARIMA / Python / Streamlit**
 
-I built a dashboard that plots historical gold prices alongside a next-day estimate.
+The ARIMA model uses past prices to estimate the next value. The dashboard lets visitors inspect the historical series alongside the forecast.
 
 [View repository ↗](https://github.com/yash-14-web/Gold-Price-Prediction-using-time-series)
 
 </details>
 
-## Tools I use
+## Experience
 
-| Area | Tools |
-| --- | --- |
-| Web applications | Python · Django · Channels · Tailwind CSS |
-| AI and analytics | RAG · MiniLM · FAISS · scikit-learn · Streamlit |
-| Cloud and data | Google Cloud · Render · Supabase · PostgreSQL · SQLite |
-| Development | Git · GitHub · Antigravity · Gemini · ChatGPT |
+**2026 – Present · Tata Consultancy Services · Chennai**
 
-## Current focus
+- **September 2026** — Joined TCS through the Ignite graduate training programme.
+- **Current role** — AI Engineer supporting enterprise users of generative AI applications.
 
-- **AetherSpace** — Grouping multiple mentions into a single email digest.
-- **Flora AI** — Connecting leaf image predictions to the results page.
-- **Document Q&A** — Retrieving relevant passages with MiniLM and FAISS.
+[![Google Cloud Associate Cloud Engineer](assets/ace.svg)](https://www.credly.com/users/yaswanth-munagoti)　[Google Skills profile](https://www.skills.google/public_profiles/11724229-11de-4421-8eba-54d390cd14a1)
+
+## Toolkit
+
+![Python, Django, PostgreSQL, Google Cloud, scikit-learn, Streamlit, Supabase and Git](assets/stack.svg)
+
+<img src="assets/terminal.svg" width="35%" align="right" alt="Illustration of a document retrieval query">
+
+**Currently building**
+
+- AetherSpace email digests for grouped mentions
+- Flora AI’s disease detection results page
+- Document search with MiniLM embeddings and FAISS
+
+<br clear="right">
 
 <details>
 <summary><strong>How I work as a vibe coder</strong></summary>
@@ -114,6 +143,10 @@ I use AI to prototype features, then review the code and test edge cases. For ex
 
 </details>
 
----
+## Activity
 
-[Explore my repositories](https://github.com/yash-14-web?tab=repositories) · [AetherSpace commits](https://github.com/yash-14-web/AetherSpace/commits/main/) · [Connect on LinkedIn](https://www.linkedin.com/in/yaswanth-munagoti-506450259)
+![Weekly AetherSpace commits from October 5 to December 27, 2026](assets/activity.svg)
+
+[Full GitHub activity](https://github.com/yash-14-web) · [AetherSpace commits](https://github.com/yash-14-web/AetherSpace/commits/main/) · [All repositories](https://github.com/yash-14-web?tab=repositories)
+
+**Let’s connect**　[LinkedIn](https://www.linkedin.com/in/yaswanth-munagoti-506450259) · [Email me](mailto:yaswanthm130@gmail.com)
